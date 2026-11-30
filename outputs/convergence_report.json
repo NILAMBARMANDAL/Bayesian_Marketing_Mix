@@ -1,0 +1,7 @@
+{
+  "max_r_hat": 1.0,
+  "n_params_r_hat_gt_1_01": 0,
+  "min_ess_bulk": 733.0,
+  "n_divergences": 0,
+  "n_params": 25
+}

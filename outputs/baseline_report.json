@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "test_rmse": 2930.0687702511564,
+    "test_r2": 0.8029609738389805,
+    "test_mean_revenue": 72158.61798483563
+  },
+  "channel_importance": {
+    "tv": 2266.8719646323184,
+    "search": 1586.9887109035155,
+    "social": 787.1517380961036,
+    "display": 529.660565424653,
+    "email": 415.4663935167444
+  },
+  "feature_cols": [
+    "trend",
+    "season_sin",
+    "season_cos",
+    "spend_tv",
+    "spend_tv_lag1",
+    "spend_tv_lag2",
+    "spend_tv_lag3",
+    "spend_search",
+    "spend_search_lag1",
+    "spend_search_lag2",
+    "spend_search_lag3",
+    "spend_social",
+    "spend_social_lag1",
+    "spend_social_lag2",
+    "spend_social_lag3",
+    "spend_display",
+    "spend_display_lag1",
+    "spend_display_lag2",
+    "spend_display_lag3",
+    "spend_email",
+    "spend_email_lag1",
+    "spend_email_lag2",
+    "spend_email_lag3"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "true_roi": {
+    "tv": 0.7441460658878076,
+    "search": 0.500642162004544,
+    "social": 0.5831303504005517,
+    "display": 0.49060256222432186,
+    "email": 1.2701910023525012
+  },
+  "mmm_recovered_roi": {
+    "tv": 0.8828316354640621,
+    "search": 0.5735635114825546,
+    "social": 0.29435454646809894,
+    "display": 0.18658480846294603,
+    "email": 0.8549918555217445
+  },
+  "mmm_vs_truth": {
+    "per_channel": [
+      {
+        "channel": "tv",
+        "true_roi": 0.7441460658878076,
+        "recovered_roi": 0.8828316354640621,
+        "abs_error": 0.13868556957625444,
+        "pct_error": 18.636874658578602
+      },
+      {
+        "channel": "search",
+        "true_roi": 0.500642162004544,
+        "recovered_roi": 0.5735635114825546,
+        "abs_error": 0.07292134947801054,
+        "pct_error": 14.565562993343873
+      },
+      {
+        "channel": "social",
+        "true_roi": 0.5831303504005517,
+        "recovered_roi": 0.29435454646809894,
+        "abs_error": 0.2887758039324528,
+        "pct_error": 49.52165561852387
+      },
+      {
+        "channel": "display",
+        "true_roi": 0.49060256222432186,
+        "recovered_roi": 0.18658480846294603,
+        "abs_error": 0.30401775376137585,
+        "pct_error": 61.968236036722445
+      },
+      {
+        "channel": "email",
+        "true_roi": 1.2701910023525012,
+        "recovered_roi": 0.8549918555217445,
+        "abs_error": 0.41519914683075665,
+        "pct_error": 32.68793008781929
+      }
+    ],
+    "mean_abs_pct_error": 35.476051878997616,
+    "rank_spearman_corr": 0.7999999999999999
+  },
+  "lightgbm_shap_vs_truth_ranking": {
+    "rank_spearman_corr": -0.09999999999999999
+  }
+}
